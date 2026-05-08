@@ -1,0 +1,32 @@
+# Block access to SQL files
+<FilesMatch "\.(sql|log|sh|bat|env)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Block direct access to includes folder (except dept_login.php)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Allow dept_login.php to be accessed directly
+    RewriteRule ^includes/dept_login\.php$ - [L]
+
+    # Block all other includes
+    RewriteRule ^includes/ - [F,L]
+
+    # Block direct access to uploads PHP files
+    RewriteRule ^uploads/.*\.(php|php5|phtml)$ - [F,L]
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# Disable directory listing
+Options -Indexes
+
+# Hide server info
+ServerSignature Off

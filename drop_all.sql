@@ -1,0 +1,43 @@
+USE church_db;
+
+SET FOREIGN_KEY_CHECKS = 0;
+
+DROP TABLE IF EXISTS women_expenses;
+DROP TABLE IF EXISTS women_birthdays;
+DROP TABLE IF EXISTS women_prayer_requests;
+DROP TABLE IF EXISTS women_announcements;
+DROP TABLE IF EXISTS women_training_attendance;
+DROP TABLE IF EXISTS women_training;
+DROP TABLE IF EXISTS women_fundraising;
+DROP TABLE IF EXISTS women_event_attendance;
+DROP TABLE IF EXISTS women_events;
+DROP TABLE IF EXISTS women_welfare;
+DROP TABLE IF EXISTS women_dues;
+DROP TABLE IF EXISTS women_meeting_attendance;
+DROP TABLE IF EXISTS women_meetings;
+DROP TABLE IF EXISTS women_leadership;
+DROP TABLE IF EXISTS women_members;
+DROP TABLE IF EXISTS project_contributions;
+DROP TABLE IF EXISTS projects;
+DROP TABLE IF EXISTS announcements;
+DROP TABLE IF EXISTS sermons;
+DROP TABLE IF EXISTS prayer_requests;
+DROP TABLE IF EXISTS choir_attendance;
+DROP TABLE IF EXISTS choir_rehearsals;
+DROP TABLE IF EXISTS choir;
+DROP TABLE IF EXISTS youth;
+DROP TABLE IF EXISTS events;
+DROP TABLE IF EXISTS expenses;
+DROP TABLE IF EXISTS financials;
+DROP TABLE IF EXISTS contributions;
+DROP TABLE IF EXISTS donations;
+DROP TABLE IF EXISTS offerings;
+DROP TABLE IF EXISTS tithes;
+DROP TABLE IF EXISTS attendance;
+DROP TABLE IF EXISTS department_members;
+DROP TABLE IF EXISTS departments;
+DROP TABLE IF EXISTS pastors;
+DROP TABLE IF EXISTS users;
+DROP TABLE IF EXISTS members;
+
+SET FOREIGN_KEY_CHECKS = 1;
